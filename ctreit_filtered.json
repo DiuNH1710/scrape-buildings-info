@@ -1,0 +1,2641 @@
+[
+  {
+    "Address":"7713 100 Avenue",
+    "GLA":"34,182",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"2801 13th Avenue",
+    "GLA":"45,804",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"9603 162nd Avenue",
+    "GLA":"64,786",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"9909 178 Street",
+    "GLA":"94,106",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"600-6900 46th Street",
+    "GLA":"67,535",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"5440 46th Street",
+    "GLA":"47,247",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"2913 48th Avenue ",
+    "GLA":"46,368",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"16-6601 48th Avenue and 6703 48th Avenue",
+    "GLA":"64,664",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"3929 49th Avenue",
+    "GLA":"54,821",
+    "Tenants":null,
+    "Contact":"Karmen Li, Leasing & Development Manager",
+    "Number":"403-461-5528"
+  },
+  {
+    "Address":"6607 50th Avenue",
+    "GLA":"28,783",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"6703 51 Street",
+    "GLA":"56,312",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"4721 51st Street",
+    "GLA":"64,021",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"3851  56 Street",
+    "GLA":"53,639",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"4215 70th Avenue",
+    "GLA":"65,109",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"9510  86th Avenue",
+    "GLA":"51,860",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"40 Bellerose Drive",
+    "GLA":"101,034",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"868 Carmichael Lane",
+    "GLA":"36,106",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"404 Cassils Road W",
+    "GLA":"45,977",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"6014 Currents Drive NW",
+    "GLA":"100,019",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"2720 Fairway Road S",
+    "GLA":"109,461",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"2510 Gaetz Avenue",
+    "GLA":"84,755",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1 Gateway Boulevard",
+    "GLA":"28,676",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"6623 Highway 16A W",
+    "GLA":"52,734",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"11839 Kingsway Avenue NW",
+    "GLA":"77,022",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"101-1500 Main Street SW",
+    "GLA":"45,995",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"38 Mcleod Avenue",
+    "GLA":"95,909",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"169 Ordze Avenue",
+    "GLA":"84,704",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"5200 Richmond Road SW",
+    "GLA":"72,996",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"250 Shawville Way SE",
+    "GLA":"89,129",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"100 650 South Railway Avenue E",
+    "GLA":"31,183",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1971 Strachan Road SE",
+    "GLA":"115,949",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"200-62 Thevenaz Industrial Trail",
+    "GLA":"59,143",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1204 - 5th Street SE",
+    "GLA":"62,379",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"5500 Dufferin Boulevard SE",
+    "GLA":"351,883",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"109 - 900 Pine Road",
+    "GLA":"39,721",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"25 Dufferin Place SE; ",
+    "GLA":"660,689",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"3214 Dunmore Road SE",
+    "GLA":"67,761",
+    "Tenants":null,
+    "Contact":"Karmen Li, Leasing & Development Manager",
+    "Number":"403-461-5528"
+  },
+  {
+    "Address":"40 Hunterhorn Drive NE",
+    "GLA":"47,000",
+    "Tenants":"Save-On Foods",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"2110 - 101 Street NW",
+    "GLA":"198,027",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"5919 2nd Avenue",
+    "GLA":"39,481",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"11702 - 101 Avenue",
+    "GLA":"152,889",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"11 Dufferin Place SE",
+    "GLA":"201,415",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"9933 100th Avenue",
+    "GLA":"13,358",
+    "Tenants":"CIBC",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"3924 118th Avenue NW",
+    "GLA":"6,601",
+    "Tenants":"CIBC",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"6150 28th Avenue NW",
+    "GLA":"8,053",
+    "Tenants":"CIBC",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"9903 82nd Avenue NW",
+    "GLA":"6,036",
+    "Tenants":"CIBC",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"98 Banff Avenue",
+    "GLA":"13,507",
+    "Tenants":"CIBC",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"3000 Emerald Drive",
+    "GLA":"122,065",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1110 Gateway Avenue",
+    "GLA":"49,927",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"616 2nd Street S",
+    "GLA":"10,415",
+    "Tenants":"Bank of Montreal",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"615 Power Center Blvd",
+    "GLA":"46,263",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"5402 Discovery Way",
+    "GLA":"118,696",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"202 Veteran's Blvd ",
+    "GLA":"104,275",
+    "Tenants":" ",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"4104 80 Avenue",
+    "GLA":"132,989",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"6312 200th Street",
+    "GLA":"88,266",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"11628  8th Street",
+    "GLA":"56,586",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"944  8th Street",
+    "GLA":"24,388",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1791 9th Avenue",
+    "GLA":"51,049",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"2000 Columbia Avenue",
+    "GLA":"67,585",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"5008 Domano Boulevard",
+    "GLA":"96,197",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"2761 Forksdale Avenue",
+    "GLA":"44,575",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"2830 Bentall Street",
+    "GLA":"181,212",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1441 Hillside Drive",
+    "GLA":"62,368",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"3221 Highway 16",
+    "GLA":"38,835",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"8238 Highway 3B",
+    "GLA":"49,121",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1655 Leckie Road",
+    "GLA":"84,822",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"32545 London Avenue",
+    "GLA":"40,621",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"570 Newman Road",
+    "GLA":"30,365",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"8277 Ontario Street",
+    "GLA":"215,594",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"960 Railway Street",
+    "GLA":"64,092",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"480 Sarah Road",
+    "GLA":"61,685",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"4380 Sunshine Coast Highway",
+    "GLA":"37,082",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"5100 Yellowhead Highway",
+    "GLA":"64,164",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"9600 93 Avenue",
+    "GLA":"198,309*",
+    "Tenants":null,
+    "Contact":"Karmen Li, Leasing & Development Manager",
+    "Number":"403-461-5528"
+  },
+  {
+    "Address":"5717 Main Street",
+    "GLA":"70,652",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1519 Admirals Road",
+    "GLA":"49,704",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1851 Mamquam Road",
+    "GLA":"35,099",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"855 Langford Highway",
+    "GLA":"67,687",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"9716 Old Fort Road",
+    "GLA":"N\/A",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"21 Station Street",
+    "GLA":"7,088",
+    "Tenants":"Bank of Montreal",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"22410 Lougheed Highway",
+    "GLA":"7,766",
+    "Tenants":"Bank of Montreal",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1711 Kenaston Boulevard",
+    "GLA":"102,897",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1041 Manitoba Avenue",
+    "GLA":"81,710",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"3615 Portage Avenue",
+    "GLA":"72,051",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"170 Provincial Trunk",
+    "GLA":"38,607",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"131 PTH 12 N",
+    "GLA":"58,537",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"2445 Saskatchewan Avenue W",
+    "GLA":"38,162",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"777 Norquay Drive",
+    "GLA":"206,708",
+    "Tenants":null,
+    "Contact":"Karmen Li, Leasing & Development Manager",
+    "Number":"403-462-3273"
+  },
+  {
+    "Address":"1188 Pembina Highway",
+    "GLA":"5,326",
+    "Tenants":"Bank of Montreal",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"388 Connell Street",
+    "GLA":"39,870",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"885 Fairville Boulevard",
+    "GLA":"58,691",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2491 King George Highway",
+    "GLA":"82,412",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"345 Miramichi Road",
+    "GLA":"53,775",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"250 King Street",
+    "GLA":"38,068",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"383 Madawaska Road",
+    "GLA":"39,857",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"384 Val D'amour Road",
+    "GLA":"66,000",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"525 Pinewood Road",
+    "GLA":"23,460",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"500 Regis Street",
+    "GLA":"64,814",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"450 Rue Du Moulin",
+    "GLA":"68,160",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"520 St. Peter Avenue",
+    "GLA":"51,807",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"75 Two Nations Crossing",
+    "GLA":"81,740",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"590 Victoria Street",
+    "GLA":"36,027",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"400 West Morland Road",
+    "GLA":"76,476",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"160 Hampton Road",
+    "GLA":"38,837",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"95 Columbus Drive",
+    "GLA":"38,420",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"50 Kelsey Drive",
+    "GLA":"59,734",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"27 Manitoba Drive",
+    "GLA":"32,517",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"26 Merchant Drive",
+    "GLA":"87,909",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"4 Murphy's Square",
+    "GLA":"74,486",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"54 Prince Rupert Drive",
+    "GLA":"31,306",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"40 Hebron Way",
+    "GLA":"93,054",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1 Cohen Place",
+    "GLA":"71,677",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"152 South Albion Street ",
+    "GLA":"48,852",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"730 Central Avenue",
+    "GLA":"53,775",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"9212 Commercial Street",
+    "GLA":"56,096",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"150 Demascus Road",
+    "GLA":"84,749",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1-6 New Pine Grove Road",
+    "GLA":"68,031",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"625 Reeves Street",
+    "GLA":"27,449",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"130 Reserve Street",
+    "GLA":"22,289",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"90 Robie Street",
+    "GLA":"62,312",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"5130 St. Margarets Bay Road",
+    "GLA":"37,208",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"49 Spar Road",
+    "GLA":"99,603",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"112 Warwick Street",
+    "GLA":"30,931",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"699 Westville Road",
+    "GLA":"80,403",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"24 Forest Hills Parkway",
+    "GLA":"62,565",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"6703 48th Avenue",
+    "GLA":"28,127",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"133 Church Street",
+    "GLA":"192,847",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"120 Starrs Road",
+    "GLA":"54,236",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"6429 Quinpool Road",
+    "GLA":"4,642",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"5527 Spring Garden Road",
+    "GLA":"8,001",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"796 Sackville Drive",
+    "GLA":"52,510",
+    "Tenants":null,
+    "Contact":"David Goldstein",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"220 Chain Lake Drive",
+    "GLA":"141,861",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"328 Old Airport Road",
+    "GLA":"65,054",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"307-311 Old Airport Road",
+    "GLA":"15,395",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1605 16th Street E",
+    "GLA":"89,646",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1002 Broad Street",
+    "GLA":"38,876",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"8181 Campeau Drive",
+    "GLA":"119,023",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"801 Centre Street",
+    "GLA":"50,374",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"20215 Chatham Street N",
+    "GLA":"30,375*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1050 Chemong Road",
+    "GLA":"64,818",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"11 Clappison Avenue",
+    "GLA":"93,257",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"155 Consumers Drive",
+    "GLA":"72,095",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"9040 County Road 17",
+    "GLA":"52,180",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"12329 County Road 2",
+    "GLA":"30,974",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"9303 County Road 93 S",
+    "GLA":"111,095",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"330 Coventry Road",
+    "GLA":"95,571",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"8081 Dufferin Street",
+    "GLA":"70,301",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1156 Dundas Street E",
+    "GLA":"113,053*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"400 Dundas Street E",
+    "GLA":"88,847*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1975 Dundas Street E",
+    "GLA":"98,457*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"811 Durham Street",
+    "GLA":"30,983",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1125 Elgin Street W",
+    "GLA":"90,985*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"656 Erb Street W",
+    "GLA":"57,580",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"10 Ferrara Drive",
+    "GLA":"56,712",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"99 First Street",
+    "GLA":"69,910",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"939 Fort William Road",
+    "GLA":"97,595",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1330 Front Street",
+    "GLA":"36,497",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"4100 Garden Street",
+    "GLA":"84,156",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"240 Garrison Road",
+    "GLA":"36,781",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"409 Government Street",
+    "GLA":"40,946",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"130 Grand Road",
+    "GLA":"28,410",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"10 Great Lakes Drive",
+    "GLA":"100,395",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2501 Greenbank Road",
+    "GLA":"84,679",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2000 Green Road",
+    "GLA":"125,981",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"341 Hastings Street N",
+    "GLA":"48,779",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"201 Highway 11 W",
+    "GLA":"35,113",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1229 Highway 17 E",
+    "GLA":"54,761",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"33277A Highway 17 W",
+    "GLA":"36,497",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"5116 Highway 21",
+    "GLA":"28,347*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"5206 Highway 69 N",
+    "GLA":"52,982",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"50 Hillside Drive S",
+    "GLA":"20,561",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"430 Holland Street W",
+    "GLA":"75,259",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"997431 Highway 11",
+    "GLA":"51,564",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"3595 Highway 144",
+    "GLA":"70,816",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"12011 Highway 17 E",
+    "GLA":"36,423",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"3850 Highway 7",
+    "GLA":"109,634",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2510 Hyde Park Gate",
+    "GLA":"88,386",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1875 Hyde Park Road",
+    "GLA":"97,710",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"3910 Innes Road",
+    "GLA":"119,753",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"605 John Street",
+    "GLA":"30,376",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"377 Kent Street W",
+    "GLA":"104,362",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1100 Kerr Street",
+    "GLA":"99,074",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1000 Kings Highway",
+    "GLA":"55,737",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"77 King William Street",
+    "GLA":"71,314",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"95 LaFleche Boulevard",
+    "GLA":"65,440",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1025 Lakeshore Boulevard E",
+    "GLA":"184809",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"160 Lindsay Street",
+    "GLA":"18,890",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"431 Louth Street",
+    "GLA":"89,347",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"30 Lynden Road",
+    "GLA":"105,362*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"300 Maidstone Avenue W",
+    "GLA":"47,033",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"304 Main Street E",
+    "GLA":"18,598",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"400 Main Street S",
+    "GLA":"17,368",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"75 Mapleview Drive W",
+    "GLA":"115,885*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"7650 Markham Road",
+    "GLA":"88,897",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"3050 Mavis Road",
+    "GLA":"91,525",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"5970 Mavis Road",
+    "GLA":"99,333",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"890 McKeown Avenue",
+    "GLA":"115,561",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"10031 McLaughlin Road",
+    "GLA":"64,277",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"485 McNeeley Avenue",
+    "GLA":"48,417",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1820 Merivale Road",
+    "GLA":"107,222",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"37 Mill Street",
+    "GLA":"11,904",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"500 Mitchell Road S",
+    "GLA":"50,184",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"450 Muskoka Road",
+    "GLA":"51,334",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"201 9th Street E",
+    "GLA":"88,522",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"465 Norwich Avenue",
+    "GLA":"90,051",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1050 O'Brien Road",
+    "GLA":"40,610*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2010 Ogilvie Road",
+    "GLA":"75,146",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1104 Pembroke Street E",
+    "GLA":"91,157",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"3 Peninsula Road",
+    "GLA":"31,934",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1735 Pickering Parkway",
+    "GLA":"89,858",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"65 Pinebush Road",
+    "GLA":"129,914",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"158 Primeway Drive",
+    "GLA":"186,838",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2560 Princess Street",
+    "GLA":"119,791",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2850 Queen Street E",
+    "GLA":"91,394",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2199 Riverside Drive",
+    "GLA":"97,532",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2135 Robertson Road",
+    "GLA":"68,429*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"311 Ryan's Well Drive",
+    "GLA":"67,696",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"380 Sandwich Street S",
+    "GLA":"44,261",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1019 Sheppard Avenue E",
+    "GLA":"155,667*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"4630 Sheppard Avenue E",
+    "GLA":"109,674*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"14325 Simcoe Street",
+    "GLA":"45,152",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1210 Steeles Avenue E",
+    "GLA":"89,581",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"127 Stone Road W",
+    "GLA":"84,228",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"25 - 1063 Talbot Street",
+    "GLA":"79,274",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"8505 Tecumseh Road E",
+    "GLA":"94,432",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"100 Thames Road E",
+    "GLA":"30,623",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1608 The Queensway",
+    "GLA":"100,621",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"327 Toronto Street S",
+    "GLA":"56,875",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"950 Tower Street S",
+    "GLA":"36,813",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"4150 Walker Road",
+    "GLA":"90,452",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"400 Weber Street N",
+    "GLA":"99,394",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1333 Wilson Road N",
+    "GLA":"88,650",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1060 Wilson Street W",
+    "GLA":"68,951",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"24270 Woodbine Avenue",
+    "GLA":"59,125",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"10 Woodlawn Road",
+    "GLA":"52,864",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"17750 Yonge Street",
+    "GLA":"115,431*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"110 Young Street",
+    "GLA":"68,983",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"3200 Rutherford Road",
+    "GLA":"89,954",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1029 Brodie Drive",
+    "GLA":"298,145",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1485 Lasalle Boulevard",
+    "GLA":"231,207",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"751-777 Upper James Street",
+    "GLA":"128,975",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"896 10th Street",
+    "GLA":"43,319",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"385 Fairway Road S.",
+    "GLA":"126,663",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"140 Prescott Centre Drive",
+    "GLA":"37,731",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1125 Wellington Road",
+    "GLA":"105,075*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"366 Bunting Road",
+    "GLA":"144,268",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"55 Mountain Road ",
+    "GLA":"207,722",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2070 Appleby Line",
+    "GLA":"63,899",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"75 Dundas Street",
+    "GLA":"101,366",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1185 West Arthur Street ",
+    "GLA":"3,500",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"13321 Loyalist Parkway",
+    "GLA":"34,850",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"441 Gibb Street",
+    "GLA":"99,655",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2150 Rymal Road E",
+    "GLA":"60,827",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"262 Erie Street S",
+    "GLA":"54,224",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1525 Camerson St.",
+    "GLA":"65,848",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"74 McNaughton Avenue",
+    "GLA":"30,967",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1093 Ontario Street",
+    "GLA":"97,908",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"8400 Healey Road",
+    "GLA":"1,400,000",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"101 Mount Forest Drive",
+    "GLA":"33,609",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1455 Innisfil Beach Road",
+    "GLA":"48,882",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"101 Bell Boulevard ",
+    "GLA":"86,756",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"705 King Street East",
+    "GLA":"28,930",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"325 Arthur Street South",
+    "GLA":"37,284",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"75 - 45th Street South",
+    "GLA":"55,999",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"24614 Adelaide Road",
+    "GLA":"67,834",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2360 Parkedale Avenue",
+    "GLA":"70,436",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"7190 Morrison Street",
+    "GLA":"224,228",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"128 Courthouse Square",
+    "GLA":"6,052",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"3 King Street South",
+    "GLA":"8,187",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"86 Main Street",
+    "GLA":"6,477",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"92 Water Street ",
+    "GLA":"28,833",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"476 Centre Street North",
+    "GLA":"62,596",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"285 Dundas street East",
+    "GLA":"69,799",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"35430 Huron Road",
+    "GLA":"53,877",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1040 Division Street",
+    "GLA":"77,762",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"175 Vetiver Drive",
+    "GLA":"n\/a",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"Canada Square",
+    "GLA":"401,677",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"474 Granville Street",
+    "GLA":"79,368",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"20 Babineau Avenue",
+    "GLA":"123,322",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"500 107e Rue",
+    "GLA":"58,867",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"223 Route 138",
+    "GLA":"31,355",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"91 Rue 2",
+    "GLA":"38,847",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"500 Autoroute Chomedey",
+    "GLA":"70,027",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1233 Autoroute Duplessis",
+    "GLA":"88,961",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"170 Avenue Lépine",
+    "GLA":"65,633",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"488 Avenue Saint-David",
+    "GLA":"41,829",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1770 Boulevard Monseigneur-Langlois",
+    "GLA":"97,021",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1675 Boulevard Albiny-Paquette",
+    "GLA":"36,913",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"10 Boulevard Bouthillier",
+    "GLA":"103,463",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"115 Boulevard Brien",
+    "GLA":"126,625*",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2225 Boulevard Crémazie ",
+    "GLA":"90,705",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"544 Boulevard Curé-Labelle",
+    "GLA":"64,744",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"140 Boulevard d'Anjou",
+    "GLA":"85,548",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"9050 Boulevard De l'Acadie",
+    "GLA":"89,287",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"355 Boulevard de la Carrière",
+    "GLA":"100,724",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"500 Boulevard de la Seigneurie",
+    "GLA":"64,911",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1055 Boulevard de Montarville",
+    "GLA":"92,802",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"3525 Boulevard des Forges",
+    "GLA":"98,931",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"5500 Boulevard des Gradins",
+    "GLA":"88,065",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"50 Rue Dupont",
+    "GLA":"1,980,165",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"280 Boulevard Fiset",
+    "GLA":"72,705",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"49 Boulevard Gérard-D.-Lévesque",
+    "GLA":"31,344",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"402 Boulevard Laure",
+    "GLA":"65,500",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"4785 Boulevard Laurier",
+    "GLA":"73,821",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1450 Boulevard Le Corbusier",
+    "GLA":"99,349",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"7555 Boulevard Maurice-Duplessis",
+    "GLA":"54,184",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1250 Boulevard Moody",
+    "GLA":"99,388",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1056 Boulevard Olivier-Vien",
+    "GLA":"24,692",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2290 Boulevard René-Lévesque",
+    "GLA":"64,566",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"245 Boulevard Rideau",
+    "GLA":"65,467",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2211 Boulevard Roland-Therrien",
+    "GLA":"91,374",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"7200 Boulevard Sainte-Anne-de-Bellevue",
+    "GLA":"73,033",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"715 Boulevard St-Joseph",
+    "GLA":"153,444",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1257 Boulevard Talbot",
+    "GLA":"77,877",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"4909 Boulevard Taschereau",
+    "GLA":"94,703",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"980 Boulevard Vachon N",
+    "GLA":"37,749",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1751 Boulevard Vézina",
+    "GLA":"45,951",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"100 Route du Président-Kennedy",
+    "GLA":"76,780",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"16821 Route Transcanadienne",
+    "GLA":"100,759",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"4500 Rue Armand-Viau",
+    "GLA":"88,372",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2300 Rue Bagot",
+    "GLA":"39,540",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"900 Boulevard Claude-Jutras",
+    "GLA":"91,016",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"600 Boulevard de la Concorde",
+    "GLA":"88,960",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"650 Rue de Parfondeval",
+    "GLA":"47,284",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"145 Rue de Salaberry",
+    "GLA":"64,928",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"6565 Rue Jean-Talon E",
+    "GLA":"77,253",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"3642 Rue Laval",
+    "GLA":"27,868",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1485 Avenue Victoria",
+    "GLA":"3,805",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"5930 Rue Martineau",
+    "GLA":"92,062",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2135 Rue Sherbrooke",
+    "GLA":"75,271",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"70 Rue Simonds N",
+    "GLA":"119,453",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1555 Rue Trudel",
+    "GLA":"110348",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"3525 Boulevard Laframboise ",
+    "GLA":"92,062",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"65 Route 132 ",
+    "GLA":"81,530",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1806 3rd Avenue",
+    "GLA":"116,142",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"3400 Boulevard Fréchette",
+    "GLA":"69,592",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"50 Boul. Morin",
+    "GLA":"77,541",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"281 Route 111 Est",
+    "GLA":"48,575",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"50 Avenue St. Luc",
+    "GLA":"47,245",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"250 Desjardins Boulevard",
+    "GLA":"27,131",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2221 Angrignon Blvd.",
+    "GLA":"88,382",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"12625 and 12645 Sherbrooke St. E",
+    "GLA":"78,464",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"50 de la Cite des Jeunes Boulevard",
+    "GLA":"86,204",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"4100 Josaphat-Rancourt Boulevard",
+    "GLA":"97,522",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"170 Rue Richelieu",
+    "GLA":"10,367",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"7355 Rue Sherbrooke Ouest",
+    "GLA":"5,460",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"4854 Rue Sherbrooke O",
+    "GLA":"3,764",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"145 Rue Puize",
+    "GLA":"53,297",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"845 Rue de Sainte-Jovite",
+    "GLA":"5,197",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1554 Avenue Van Horne",
+    "GLA":"9,003",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"500 Avenue Victoria",
+    "GLA":"7,400",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"991 Boul du Seminaire Nord",
+    "GLA":"9,208",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"70 Boul Frontenac Est",
+    "GLA":"57,636",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"855 Boulevard du Seminaire N",
+    "GLA":"103,766",
+    "Tenants":"Canadian Tire",
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"630 Boulevard Wilfred-Hamel",
+    "GLA":"125,127",
+    "Tenants":"Canadian Tire",
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"705 Rue Clemenceau",
+    "GLA":"89,841",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1805, 12e Avenue Nord",
+    "GLA":"100,754",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2302 8th Avenue",
+    "GLA":"28,677",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"655 Albert Street",
+    "GLA":"100,480",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"200 King Street",
+    "GLA":"38,931",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1811 22nd Avenue NE",
+    "GLA":"79,368",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1731 Preston Avenue N",
+    "GLA":"88,942",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"2325 Prince of Wales Drive",
+    "GLA":"98,583",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1240 Sims Avenue",
+    "GLA":"39,659",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"300 Stonegate Road",
+    "GLA":"28,622",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"227 Broadway Street E",
+    "GLA":"264,536",
+    "Tenants":null,
+    "Contact":"Karmen Li, Leasing & Development Manager",
+    "Number":"403-461-5528"
+  },
+  {
+    "Address":"230 Centennial Drive North",
+    "GLA":"72,231",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"205 Hamilton Road",
+    "GLA":"34,621",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"11802 Railway Avenue East",
+    "GLA":"38,233",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"400 Thatcher Drive East",
+    "GLA":"135,471",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"18 Chilkoot Way",
+    "GLA":"103,276",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"1100 Princess Street",
+    "GLA":"",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"1519 Regent Avenue West",
+    "GLA":"101,000",
+    "Tenants":"Canadian Tire",
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"4585 Uplands Drive",
+    "GLA":"140,729",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"228-242 Route 117",
+    "GLA":"128,000",
+    "Tenants":null,
+    "Contact":"David Goldstein, VP Eastern Canada",
+    "Number":"416-480-8442"
+  },
+  {
+    "Address":"2479 Highway 97 North",
+    "GLA":"",
+    "Tenants":null,
+    "Contact":"Clint Elenko, VP Western Canada",
+    "Number":"403-216-4677"
+  },
+  {
+    "Address":"388 Country Hills Blvd NE",
+    "GLA":"200,582",
+    "Tenants":null,
+    "Contact":"Karmen Li, Leasing & Development Manager",
+    "Number":"403-461-5528"
+  }
+]

@@ -1,0 +1,1330 @@
+[
+    {
+        "Owner": "RioCan",
+        "Address": "1293 Bloor Street West",
+        "GLA": 5683,
+        "Tenants": "Bank of Montreal",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "1650 - 1660 Carling Avenue",
+        "GLA": 142188,
+        "Tenants": "Boston Pizza",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "1860 Bayview",
+        "GLA": 70318,
+        "Tenants": "Shoppers Drug Mart, Cyclebar, TD , Whole Foods Market",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "1910 Bank St",
+        "GLA": 6425,
+        "Tenants": "Starbucks",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "2323 Yonge Street",
+        "GLA": 67000,
+        "Tenants": "Bell, Chipotle Mexican Grill",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "2329 Yonge Street",
+        "GLA": 10449,
+        "Tenants": "Dollarama",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "2345 Yonge Street",
+        "GLA": 165000,
+        "Tenants": "Shoppers Drug Mart",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "2422 Fairview Street",
+        "GLA": 6221,
+        "Tenants": "Swiss Chalet",
+        "Contact": "Howard Werger",
+        "Number": "416-843-7204"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "2453 Yonge Street",
+        "GLA": 9812,
+        "Tenants": "TD ",
+        "Contact": "Howard Werger",
+        "Number": "416-843-7204"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "279 Rue St. Charles",
+        "GLA": 5015,
+        "Tenants": "Bank of Montreal",
+        "Contact": "Andrew Mikhail",
+        "Number": "514-679-8892"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "2950 Carling Avenue",
+        "GLA": 10442,
+        "Tenants": "Dollarama",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "2955 Bloor Street West",
+        "GLA": 9748,
+        "Tenants": "Swiss Chalet, RBC Royal Bank",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "2956 Eglinton Ave E",
+        "GLA": null,
+        "Tenants": "",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "2969 Bloor Street West",
+        "GLA": null,
+        "Tenants": "",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "2978 Eglinton Ave E",
+        "GLA": null,
+        "Tenants": "",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "2990 Eglinton Avenue East",
+        "GLA": 6200,
+        "Tenants": "Swiss Chalet",
+        "Contact": "Howard Werger",
+        "Number": "416-843-7204"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "404 Town Centre",
+        "GLA": 267954,
+        "Tenants": "GoodLife Fitness, Shoppers Drug Mart, Harvey's, Metro, Dollarama, Bank of Montreal, Walmart, Global Pet Foods",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "491 College Street",
+        "GLA": 23500,
+        "Tenants": "LCBO",
+        "Contact": "Howard Werger",
+        "Number": "416-843-7204"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "5TH and THIRD East Village",
+        "GLA": 178000,
+        "Tenants": "TD , Winners, Shoppers Drug Mart, Scotiabank, Subway, Real Canadian Superstore",
+        "Contact": "Laura Natale",
+        "Number": "403-444-2861"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "602-606 King Street West",
+        "GLA": 53864,
+        "Tenants": "",
+        "Contact": "Gord Oughton",
+        "Number": ""
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "642 King Street West",
+        "GLA": 25992,
+        "Tenants": "",
+        "Contact": "Gord Oughton",
+        "Number": ""
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "649 Queen St West",
+        "GLA": 14200,
+        "Tenants": "CB2",
+        "Contact": "Howard Werger",
+        "Number": "416-843-7204"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "6666 Lundy's Lane",
+        "GLA": 8434,
+        "Tenants": "Swiss Chalet",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "740 Dupont",
+        "GLA": 35000,
+        "Tenants": "Farm Boy , LCBO",
+        "Contact": "Howard Werger",
+        "Number": "416-843-7204"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "85 Bloor Street West",
+        "GLA": 13810,
+        "Tenants": "COS",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "945 Smyth Road",
+        "GLA": 8532,
+        "Tenants": "Bank of Montreal",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Ajax Marketplace",
+        "GLA": 70724,
+        "Tenants": "Food Basics, Bank of Montreal, Rexall , Little Caesar's, Dollarama",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Albion Centre",
+        "GLA": 376579,
+        "Tenants": "Subway, The Beer Store, A&W, No Frills, Dollarama, CIBC, Canadian Tire, Kumon Math And Reading Centre, Shoppers Drug Mart, Rogers, Real Fruit Bubble Tea, Tim Hortons, Bell, LCBO, YMCA, Specsavers, Bar Burrito, Bank of Montreal",
+        "Contact": "Jack Perzow",
+        "Number": "437-440-0444"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Bathurst College Centre",
+        "GLA": 146627,
+        "Tenants": "Winners, Scotiabank, FreshCo.",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Burlington Centre",
+        "GLA": 738000,
+        "Tenants": "CIBC, Freshii, Laura Secord, EB Games, Real Fruit Bubble Tea, Specsavers, TD , Chipotle Mexican Grill, East Side Mario's, Denninger's, Shoppers Drug Mart, The Shoe Company, Reitmans, Bank of Montreal, Rogers, Telus, HomeSense, Tip Top, Winners, Indigo , Bell, Flight Centre, Mark's, PetSmart, Old Navy, A&W, Subway, Tim Hortons, SportChek, Dollarama, Kelsey's, GoodLife Fitness",
+        "Contact": "Bryan Kolle",
+        "Number": "416-866-8401"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Centre Carnaval Pierrefonds",
+        "GLA": 129589,
+        "Tenants": "Super C, Dollarama, Subway, TD , SAQ",
+        "Contact": "Gina Mastromonaco",
+        "Number": "514-232-7570"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Centre Concorde",
+        "GLA": 63298,
+        "Tenants": "IGA, Tim Hortons, Jean Coutu, Desjardins",
+        "Contact": "Andrew Mikhail",
+        "Number": "514-679-8892"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Centre Rene A Robert",
+        "GLA": 75025,
+        "Tenants": "IGA, Dollarama",
+        "Contact": "Andrew Mikhail",
+        "Number": "514-679-8892"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Centre RioCan Kirkland",
+        "GLA": 319445,
+        "Tenants": "Bouclair, Cineplex, Dollarama, Subway, Linen Chest, Tim Hortons",
+        "Contact": "Patrizia Ramundo",
+        "Number": "438-342-3806"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Centre Sicard",
+        "GLA": 106329,
+        "Tenants": "Subway, Tim Hortons, Jean Coutu, TD , SAQ, IGA / Sobeys",
+        "Contact": "Gina Mastromonaco",
+        "Number": "514-232-7570"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Centre St. Jean",
+        "GLA": 104280,
+        "Tenants": "Uniprix, IGA, Tim Hortons, A&W",
+        "Contact": "Andrew Mikhail",
+        "Number": "514-679-8892"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Centre St. Julie",
+        "GLA": 60778,
+        "Tenants": "IGA, Uniprix, Anytime Fitness",
+        "Contact": "Andrew Mikhail",
+        "Number": "514-679-8892"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Centre St. Martin",
+        "GLA": 248974,
+        "Tenants": "RBC Royal Bank, World Gym, Dollarama, Pharmaprix, Giant Tiger",
+        "Contact": "Andrew Mikhail",
+        "Number": "514-679-8892"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Chapman Mills Marketplace",
+        "GLA": 566673,
+        "Tenants": "Walmart, Winners, Sephora, Bulk Barn, Bell, First Choice Haircutters, Kelsey's, Sleep Country Canada, Tim Hortons, Galaxy Theatres, Telus, EB Games, Play It Again Sports, Anytime Fitness, LCBO, Mark's, Scotiabank, TD , SportChek, Staples, PetSmart, Reitmans, Mastermind Toys, Rogers, Indigo , Carter's Osh Kosh, The Shoe Company, La Vie En Rose, Wendy's, Best Buy",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Clarkson Village Shopping Centre",
+        "GLA": 63835,
+        "Tenants": "Dollarama, Global Pet Foods",
+        "Contact": "Matthew McDowell",
+        "Number": "647- 502-7413"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Coliseum Ottawa",
+        "GLA": 109260,
+        "Tenants": "Cineplex, Shoppers Drug Mart",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Corbett Centre",
+        "GLA": 457458,
+        "Tenants": "Winners, The Shoe Company, Gap, No Frills, Dollarama, Carter's Osh Kosh, Sleep Country Canada, Michaels, HomeSense, East Side Mario's, Montana's",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Dufferin Plaza",
+        "GLA": 70100,
+        "Tenants": "Staples, TD , Tim Hortons, Swiss Chalet",
+        "Contact": "Howard Werger",
+        "Number": "416-843-7204"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Dundas 427 Marketplace",
+        "GLA": 97885,
+        "Tenants": "Fit 4 Less",
+        "Contact": "Matthew McDowell",
+        "Number": "647- 502-7413"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Eagles Landing",
+        "GLA": 175672,
+        "Tenants": "Lullaboo Nursery & Childcare Center, Sleep Country Canada, Starbucks, Dollarama, The Beer Store, Rogers, First Choice Haircutters, Pet Valu, TD , Subway, RBC Royal Bank, Hero Burger",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "East Hills Shopping Centre",
+        "GLA": 880000,
+        "Tenants": "Cineplex, Walmart, Sherwin-Williams, McDonald's, PetSmart, TD , CIBC, Subway, Starbucks, Rogers, Bulk Barn, Sleep Country Canada, Staples, Marshalls, Michaels, HomeSense, SportChek, Mark's, Dollarama, Bar Burrito, Mr. Lube",
+        "Contact": "Laura Natale",
+        "Number": "403-444-2861"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Edmonton Walmart Centre",
+        "GLA": 319627,
+        "Tenants": "Bar Burrito, Walmart, Wendy's, Bulk Barn, EB Games, Tim Hortons, Dollar Tree, Golf Town",
+        "Contact": "Chris Conrod",
+        "Number": "403-444-2854"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "ePlace",
+        "GLA": 23500,
+        "Tenants": "Burgers Priest",
+        "Contact": "Ethan Yaphe",
+        "Number": "416-697-9623"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Fairlawn Plaza",
+        "GLA": 8322,
+        "Tenants": "Sleep Country Canada",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Galeries Laurentides",
+        "GLA": 30314,
+        "Tenants": "Service Canada",
+        "Contact": "Gina Mastromonaco",
+        "Number": "514-232-7570"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Galeries Mille-Iles",
+        "GLA": 252450,
+        "Tenants": "CIBC, World Gym, SAQ",
+        "Contact": "Andrew Mikhail",
+        "Number": "514-679-8892"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Garrard & Taunton",
+        "GLA": 146835,
+        "Tenants": "RONA",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Georgian Mall",
+        "GLA": 601755,
+        "Tenants": "Tip Top, Laura Secord, H&M, A&W, Roots, Zumiez, Sephora, Tim Hortons, Bell, Soft Moc, American Eagle Outfitters, Rogers, Bath & Body Works, La Vie En Rose, Shoppers Drug Mart, Subway, Body Shop, Bikini Village, Swarovski, Real Fruit Bubble Tea, Garage Clothing Co., GameStop, Pandora, Telus, Rocky Mountain Chocolate Factory, Bank of Montreal, Indigo , Structube , SportChek, Carter's Osh Kosh, L.L. Bean",
+        "Contact": "Bryan Kolle",
+        "Number": "416-866-8401"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Glendale Marketplace",
+        "GLA": 53963,
+        "Tenants": "Rexall , Subway",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Grandview Corners",
+        "GLA": 614319,
+        "Tenants": "TD , Scotiabank, Mark's, The Home Depot, Sephora, Skechers, La Vie En Rose, Bell, Garage Clothing Co., The Shoe Company, Adidas, Indigo , Old Navy, Soft Moc, Tim Hortons, The Brick, Walmart, Best Buy, Kumon Math And Reading Centre, Subway, CIBC",
+        "Contact": "Laura Natale",
+        "Number": "403-444-2861"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Grant Crossing",
+        "GLA": 365345,
+        "Tenants": "Winners, Bouclair, Value Village, Dollarama, HomeSense, National Bank Of Canada, The Shoe Company, Michaels, Bar Burrito, CIBC, Re/Max",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Halton Hills Shopping Centre",
+        "GLA": 73030,
+        "Tenants": "Dollarama, Pet Valu, Bulk Barn, Food Basics, TD ",
+        "Contact": "Matthew McDowell",
+        "Number": "647- 502-7413"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Hamilton Walmart Centre",
+        "GLA": 312914,
+        "Tenants": "Sleep Country Canada, Staples, Bouclair, RBC Royal Bank, Walmart, First Choice Haircutters, Carter's Osh Kosh, Healthy Planet, Dollar Tree, Subway, Winners, CIBC, La Vie En Rose, Bank of Montreal, Shoppers Drug Mart",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Heart Lake Town Centre",
+        "GLA": 123572,
+        "Tenants": "Bank of Montreal, Metro, First Choice Haircutters, Shoppers Drug Mart, The Beer Store, Dollarama, Subway, Wendy's",
+        "Contact": "Jack Perzow",
+        "Number": "437-440-0444"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Herongate Square",
+        "GLA": 270000,
+        "Tenants": "PetSmart, Dollarama, GoodLife Fitness, Rexall , Subway, Little Caesar's, Food Basics, Scotiabank, A&W",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Hunt Club Centre",
+        "GLA": 67186,
+        "Tenants": "Shoppers Drug Mart, Scotiabank, Metro",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Jasper Gates Shopping Centre",
+        "GLA": 146063,
+        "Tenants": "Dollarama, Specsavers, Little Caesar's, Orangetheory Fitness, Subway, Bar Burrito, Starbucks, TD , London Drugs",
+        "Contact": "Chris Conrod",
+        "Number": "403-444-2854"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Kendalwood Park Plaza",
+        "GLA": 158688,
+        "Tenants": "The Beer Store, Shoppers Drug Mart, FreshCo., Value Village, Dollarama, Pet Valu, M&M Food Market, Bar Burrito, Play It Again Sports",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "King Portland Centre",
+        "GLA": 331000,
+        "Tenants": "Indigo ",
+        "Contact": "Gord Oughton",
+        "Number": ""
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Lawrence Allen Centre",
+        "GLA": 657821,
+        "Tenants": "Specsavers, Fortino's, Canadian Tire, HomeSense, PetSmart, Structube , Tim Hortons, Bell, Service Canada, LCBO, Rexall , McDonald's, Bar Burrito, Medix, Real Fruit Bubble Tea, Dollarama, Marshalls, Fit 4 Less, Toys R Us, Value Village",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Lawrence Plaza",
+        "GLA": null,
+        "Tenants": "Carter's Osh Kosh, Winners, Second Cup , Metro, CIBC, LCBO, Shoppers Drug Mart, The Shoe Company",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Les Galeries Lachine",
+        "GLA": 167383,
+        "Tenants": "Banque Nationale, Dollarama, TD , Subway, Pharmaprix",
+        "Contact": "Patrizia Ramundo",
+        "Number": "438-342-3806"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Lowe's Sunridge Centre",
+        "GLA": 213100,
+        "Tenants": "RONA, RBC Royal Bank, Subway, Dollar Tree, GoodLife Fitness, Golf Town",
+        "Contact": "Abby Warren",
+        "Number": "403-463-1376"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Meadow Ridge Plaza",
+        "GLA": 111762,
+        "Tenants": "McDonald's, Subway, The Beer Store, Dollarama, Scotiabank, GoodLife Fitness",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Mega Centre Notre-Dame",
+        "GLA": 546505,
+        "Tenants": "Harvey's, Dollarama, Sephora, SAQ, Second Cup , Carter's Osh Kosh, TD , The Gap, JYSK, Gold's Gym, Service Canada",
+        "Contact": "Gina Mastromonaco",
+        "Number": "514-232-7570"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Millcroft Shopping Centre",
+        "GLA": 357360,
+        "Tenants": "Metro, The Beer Store, Value Village, Shoppers Drug Mart, Mark's, McDonald's, TD , LCBO",
+        "Contact": "Bryan Kolle",
+        "Number": "416-866-8401"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Mount Sinai Food Hall",
+        "GLA": 3586,
+        "Tenants": "Aroma, Bar Burrito",
+        "Contact": "Ethan Yaphe",
+        "Number": "416-697-9623"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Northgate Village Shopping Centre",
+        "GLA": 395990,
+        "Tenants": "Tim Hortons, Harvey's, Wendy's, Red Lobster, Olive Garden, Dollarama, Gold's Gym, Safeway",
+        "Contact": "Laura Natale",
+        "Number": "403-444-2861"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Oakville Place",
+        "GLA": 462035,
+        "Tenants": "Telus, Shoppers Drug Mart, Body Shop, Garage Clothing Co., Carter's Osh Kosh, Bath & Body Works, Bell, Tip Top, Soft Moc, Roots, Purdy's Chocolates, Specsavers, H&M, SportChek, Hudson's Bay Company, Pandora, L.L. Bean, Mark's, GoodLife Fitness, Bank of Montreal, Sephora, Rogers, Best Buy, Bikini Village, Dollarama, La Vie En Rose, Real Fruit Bubble Tea, Swarovski, A&W, Bar Burrito, Tim Hortons, PetSmart",
+        "Contact": "Matthew McDowell",
+        "Number": "647- 502-7413"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Place Carnaval Laval",
+        "GLA": 108214,
+        "Tenants": "Adonis, Jean Coutu, TD , Subway, Dollarama",
+        "Contact": "Andrew Mikhail",
+        "Number": "514-679-8892"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Place La Prairie",
+        "GLA": 70934,
+        "Tenants": "IGA, Dollarama",
+        "Contact": "Andrew Mikhail",
+        "Number": "514-679-8892"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Rhythm",
+        "GLA": null,
+        "Tenants": "Pet Valu",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Beacon Hill",
+        "GLA": 787206,
+        "Tenants": "Michaels, PetSmart, Rogers, Montana's, La Vie En Rose, A&W, Golf Town, SportChek, Subway, Telus, TD , Reitmans, Penningtons, Starbucks, The Shoe Company, Dollarama, GoodLife Fitness, Mark's, Shoppers Drug Mart, Canadian Tire, Winners, Best Buy, Specsavers, Paris Baguette, The Brick, Bell, Home Depot",
+        "Contact": "Abby Warren",
+        "Number": "403-463-1376"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Brentwood",
+        "GLA": 286594,
+        "Tenants": "Anytime Fitness, Harvey's, London Drugs, FreshCo., TD , ATB Financial, Starbucks, Sleep Country Canada, HomeSense, Dollarama, Bank of Montreal",
+        "Contact": "Abby Warren",
+        "Number": "403-463-1376"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Bristol",
+        "GLA": 96571,
+        "Tenants": "Value Village, A Buck Or Two, Fit 4 Less, McDonald's, Bar Burrito, Subway, Bank of Montreal",
+        "Contact": "Jack Perzow",
+        "Number": "437-440-0444"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Centre Barrie",
+        "GLA": 244589,
+        "Tenants": "Zehrs, RBC Royal Bank, RONA, MEC, Mr. Lube, Tim Hortons, RBC Insurance",
+        "Contact": "Bryan Kolle",
+        "Number": "416-866-8401"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Centre Belcourt",
+        "GLA": 402989,
+        "Tenants": "Food Basics, Dollar Tree, RONA, East Side Mario's, Pet Valu, CIBC",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Centre Burloak",
+        "GLA": 454656,
+        "Tenants": "Longo's, Dollarama, Cineplex, La Vie En Rose, Tommy Hilfiger, Sleep Country Canada, Guess, Skechers, Kelsey's, Swiss Chalet, Milestone's Restaurant",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Centre Kingston",
+        "GLA": 756093,
+        "Tenants": "Cineplex, Staples, HomeSense, Michaels, Giant Tiger, The Brick, Food Basics, Best Buy, PetSmart, Golf Town, JYSK, Dollarama, EB Games, Bell, Starbucks, East Side Mario's, Freshii, Denny's , Scotiabank, Kelsey's, Montana's, Under Armour, TD , Structube , Lee Valley , Old Navy, Mark's, Skechers, Little Caesar's, The Shoe Company",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Centre Milton",
+        "GLA": 291465,
+        "Tenants": "PetSmart, The Beer Store, Dollarama, CIBC, Bank of Montreal, Telus, Bell, L.A. Fitness, Sephora, Sleep Country Canada, Cineplex, Boston Pizza",
+        "Contact": "Jack Perzow",
+        "Number": "437-440-0444"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Centre Sudbury",
+        "GLA": 669193,
+        "Tenants": "Kelsey's, Chapters, The Shoe Company, No Frills, Staples, Dollar Tree, PetSmart, Old Navy, Michaels, Skechers, Structube , Boston Pizza, La Vie En Rose, Under Armour, Tip Top, Montana's",
+        "Contact": "Matthew McDowell",
+        "Number": "647- 502-7413"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Clarkson Crossing",
+        "GLA": 213077,
+        "Tenants": "LCBO, Bar Burrito, Pet Valu, Starbucks, Mastermind Toys, HomeSense, Canadian Tire, Metro, Shoppers Drug Mart, Mark's, Bank of Montreal, Rogers",
+        "Contact": "Matthew McDowell",
+        "Number": "647- 502-7413"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Clearbrook",
+        "GLA": 189552,
+        "Tenants": "Boston Pizza, Canada Post, BC Liquor Store, Mastermind Toys, Staples, A&W, Sherwin-Williams, FreshCo., RBC Royal Bank, GoodLife Fitness",
+        "Contact": "Laura Natale",
+        "Number": "403-444-2861"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Colossus",
+        "GLA": 702228,
+        "Tenants": "Tim Hortons, Guess, Sephora, Marshalls, La Vie En Rose, Linen Chest, Hero Burger, PetSmart, Structube , Golf Town, Shoeless Joe's, Tip Top, HomeSense, Dollarama, Costco, Giant Tiger, Longo's, Staples, Party City",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Dawson Manor",
+        "GLA": 66721,
+        "Tenants": "Staples, Mark's",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Dixie & Dundas",
+        "GLA": 175672,
+        "Tenants": "Tim Hortons, Rexall , FreshCo., L.A. Fitness",
+        "Contact": "Matthew McDowell",
+        "Number": "647- 502-7413"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Donald",
+        "GLA": null,
+        "Tenants": "Staples, Winners, Dollarama, Tim Hortons, Subway",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Dundas East",
+        "GLA": null,
+        "Tenants": "Mr. Lube, A&W, Tim Hortons",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Durham",
+        "GLA": 1089368,
+        "Tenants": "EB Games, Sephora, The Brick, Party City, The Keg, Bell, Mark's, Dollarama, Reitmans, Garage Clothing Co., Gap, LCBO, Chapters, Winners, Walmart, Carter's Osh Kosh, Soft Moc, Specsavers, Bank of Montreal, Under Armour, Canadian Tire, Sleep Country Canada, The Shoe Company, PetSmart, Structube , Telus, La Vie En Rose, Roots, Healthy Planet, Marshalls, Tim Hortons, HomeSense, Michaels, Dollar Tree, Value Village, Guess, Bath & Body Works, CIBC, Penningtons, Cineplex",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Elgin Mills Crossing",
+        "GLA": 441325,
+        "Tenants": "Subway, Hero Burger, Freshii, Dollarama, Orangetheory Fitness, Michaels, TD , Bar Burrito, Staples, Scotiabank, Paris Baguette, Pi Co., Healthy Planet, PetSmart, Costco, Home Depot",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Elmvale",
+        "GLA": 146699,
+        "Tenants": "Dollarama, Home Hardware, LCBO, Rexall , The Beer Store, First Choice Haircutters, Starbucks, RBC Royal Bank",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Empress",
+        "GLA": 238811,
+        "Tenants": "Shoppers Drug Mart, Cineplex, Dollarama, Wendy's, PetSmart, LCBO, Real Fruit Bubble Tea, RBC Royal Bank, Second Cup ",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Five Points",
+        "GLA": 191034,
+        "Tenants": "Starbucks, L.A. Fitness, Dollarama, JYSK, Value Village, Metro, TD , The Beer Store, Rogers, Mr. Lube",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Gatineau",
+        "GLA": 300007,
+        "Tenants": "Canadian Tire, EB Games, Super C",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Glenmore",
+        "GLA": 146061,
+        "Tenants": "Subway, Telus, Safeway, TD , Bank of Montreal, Starbucks, McDonald's",
+        "Contact": "Abby Warren",
+        "Number": "403-463-1376"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Grand Park",
+        "GLA": 118681,
+        "Tenants": "Winners, Fit 4 Less, Staples, Shoppers Drug Mart, Kelsey's, First Choice Haircutters",
+        "Contact": "Matthew McDowell",
+        "Number": "647- 502-7413"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Green Lane",
+        "GLA": 417668,
+        "Tenants": "Sleep Country Canada, Reitmans, First Choice Haircutters, Carter's Osh Kosh, Bulk Barn, Dollar Tree, PetSmart, Michaels, Value Village, Kelsey's, Milestone's Restaurant",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Hall",
+        "GLA": 227326,
+        "Tenants": "GoodLife Fitness, Michaels, Marshalls, No Frills, Cineplex",
+        "Contact": "Josh Katz",
+        "Number": "416-644-3032"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Harwood",
+        "GLA": 180151,
+        "Tenants": "Best Buy, Old Navy, Kelsey's",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Kanata",
+        "GLA": 386336,
+        "Tenants": "Loblaws, Subway, Pet Valu, Baskin Robbins, Dollarama, Healthy Planet, Chapters, Walmart, Bell, First Choice Haircutters, Kelsey's, TD , Montana's, Harvey's",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan La Gappe",
+        "GLA": 372883,
+        "Tenants": "Subway, Carter's Osh Kosh, Dollarama, Bulk Barn, Reitmans, Walmart, Mark's, EB Games, Michaels, Golf Town, Boston Pizza, Bouclair, TD , Anytime Fitness, Starbucks, Winners, Desjardins, Structube ",
+        "Contact": "Andrew Mikhail",
+        "Number": "514-679-8892"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Langley Centre",
+        "GLA": 380088,
+        "Tenants": "Montana's, Under Armour, Olive Garden, The Shoe Company, No Frills, Tip Top, Marshalls, Michaels, Golf Town, La Vie En Rose, Party City, Bank of Montreal, Indigo , Leon's, PetSmart, Mastermind Toys, Milestone's Restaurant",
+        "Contact": "Laura Natale",
+        "Number": "403-444-2861"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Leaside Centre",
+        "GLA": 133035,
+        "Tenants": "Canadian Tire, Canadian Tire Showroom",
+        "Contact": "Howard Werger",
+        "Number": "416-843-7204"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Lincoln",
+        "GLA": 284947,
+        "Tenants": "Metro, Rexall , Wendy's",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Marketplace Toronto",
+        "GLA": 447438,
+        "Tenants": "Winners, Bulk Barn, Sephora, Fit 4 Less, Pet Valu, Dollarama, Fabricland, Sherwin-Williams, Real Fruit Bubble Tea, LCBO, Freshii, Canada Post, Sleep Country Canada, Starbucks, Subway, First Choice Haircutters",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Markington",
+        "GLA": 173029,
+        "Tenants": "Metro, GoodLife Fitness, Dollarama",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Mayfield",
+        "GLA": 429682,
+        "Tenants": "Boston Pizza, Penningtons, Rogers, JYSK, Carter's Osh Kosh, Party City, Dollarama, The Shoe Company, Pet Valu, Sephora, Value Village, Joey, Second Cup , A&W",
+        "Contact": "Chris Conrod",
+        "Number": "403-444-2854"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Meadowlands",
+        "GLA": 589209,
+        "Tenants": "Best Buy, Michaels, SportChek, Structube , PetSmart, Carter's Osh Kosh, Sherwin-Williams",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Meadows",
+        "GLA": 409184,
+        "Tenants": "TD , ATB Financial, Dollarama, Winners, Value Village, Montana's, RBC Insurance, Little Caesar's, Staples, RBC Royal Bank, Bell, Home Depot, Sephora, Specsavers, Sleep Country Canada, Scotiabank, CIBC, PetSmart, Skechers, Bar Burrito, Mark's, Subway",
+        "Contact": "Chris Conrod",
+        "Number": "403-444-2854"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Merivale Place",
+        "GLA": 200177,
+        "Tenants": "No Frills, Anytime Fitness, Winners, Dollarama, Value Village, The Beer Store, Scotiabank",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Newmarket",
+        "GLA": 92688,
+        "Tenants": "Mr. Lube, Dollarama, Pet Valu, First Choice Haircutters, Metro, Bank of Montreal, A&W",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Niagara Falls",
+        "GLA": 393739,
+        "Tenants": "Zehrs",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Orleans",
+        "GLA": 297251,
+        "Tenants": "Metro, The Home Depot, Tim Hortons, Shoeless Joe's, Staples, Penningtons, Party City, JYSK, Reitmans, Sleep Country Canada, First Choice Haircutters, Real Fruit Bubble Tea, Subway",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Riverbend",
+        "GLA": 138654,
+        "Tenants": "CIBC, Orangetheory Fitness, Safeway, TD , Subway, Desjardins, Shoppers Drug Mart",
+        "Contact": "Chris Conrod",
+        "Number": "403-444-2854"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Scarborough Centre",
+        "GLA": 326823,
+        "Tenants": "L.A. Fitness, Costco, McDonald's, Kelsey's, Value Village, Staples, TD , PetSmart, Sherwin-Williams, Skechers",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Shawnessy",
+        "GLA": 841105,
+        "Tenants": "First Choice Haircutters, Value Village, Global Pet Foods, Subway, M&M Food Market, Swiss Chalet, Boston Pizza, ATB Financial, Dollarama, Play It Again Sports, Tim Hortons, La Vie En Rose, Winners, CIBC, Shoppers Drug Mart, Best Buy, SportChek, Staples, Bar Burrito, The Shoe Company, Mark's, Reitmans, The Brick, London Drugs, Michaels",
+        "Contact": "Abby Warren",
+        "Number": "403-463-1376"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Signal Hill Centre",
+        "GLA": 592173,
+        "Tenants": "Sephora, Adidas, Staples, Dollarama, Winners, Second Cup , Marshalls, A&W, Indigo , Little Caesar's, Tip Top, A Buck Or Two, La Vie En Rose, Harvey's, Tim Hortons, RONA, The Keg, RBC Royal Bank, Freshii, RBC Insurance, Structube , TD , Pet Valu, The Shoe Company, Michaels",
+        "Contact": "Abby Warren",
+        "Number": "403-463-1376"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Southgate",
+        "GLA": 72627,
+        "Tenants": "Tim Hortons, Dollarama, First Choice Haircutters, Rogers, Pet Valu, Subway, Real Fruit Bubble Tea, Scotiabank, Shoppers Drug Mart, Metro",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan St. Laurent",
+        "GLA": 308031,
+        "Tenants": "Dollar Tree, Boston Pizza, Global Pet Foods, Food Basics, National Bank Of Canada, LCBO, First Choice Haircutters, Party City, Giant Tiger, Adonis",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Thickson Ridge",
+        "GLA": 492031,
+        "Tenants": "PetSmart, Winners, JYSK, Bouclair, HomeSense, MEC, Golf Town, Best Buy, Michaels, Structube , Sherwin-Williams",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Thornhill",
+        "GLA": 140370,
+        "Tenants": "No Frills, Dollarama, HomeSense, Winners, TD , Sleep Country Canada",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Warden",
+        "GLA": 230967,
+        "Tenants": "The Shoe Company, Sleep Country Canada, First Choice Haircutters, Subway, Penningtons, RONA, Michaels, Marshalls, Dollar Tree",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Westgate",
+        "GLA": 165660,
+        "Tenants": "Shoppers Drug Mart, Second Cup , Canada Post",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Windfields",
+        "GLA": 839000,
+        "Tenants": "FreshCo., Service Canada, Dollarama, Starbucks, Tim Hortons, Wendy's, Scotiabank, Bar Burrito, LCBO, Baskin Robbins, Pet Valu, TD , Kumon Math And Reading Centre, PetSmart, Bank of Montreal, Subway, Sleep Country Canada, CIBC",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCan Woodview Place",
+        "GLA": 145401,
+        "Tenants": "LCBO, Food Basics, Fit 4 Less, Party City, National Bank Of Canada",
+        "Contact": "Bryan Kolle",
+        "Number": "416-866-8401"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCentre Brampton",
+        "GLA": 103607,
+        "Tenants": "Real Fruit Bubble Tea, Global Pet Foods, Bar Burrito, Food Basics, Harvey's, Bulk Barn, Sleep Country Canada, Anytime Fitness, Mr. Lube, TD ",
+        "Contact": "Matthew McDowell",
+        "Number": "647- 502-7413"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCentre Kanata",
+        "GLA": 108562,
+        "Tenants": "Pet Valu, First Choice Haircutters, Bar Burrito, Dollarama, Sobeys, Little Caesar's, LCBO, Rexall ",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "RioCentre Oakville",
+        "GLA": 106884,
+        "Tenants": "McDonald's, Bar Burrito, Mr. Lube, Tim Hortons, TD , Food Basics, Dollarama, Shoppers Drug Mart, Subway",
+        "Contact": "Jack Perzow",
+        "Number": "437-440-0444"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Sage Hill Crossing",
+        "GLA": 384000,
+        "Tenants": "Walmart, Scotiabank, McDonald's, RBC Royal Bank, Tim Hortons, Pet Valu, ATB Financial, Bulk Barn, Dollarama, Subway, Value Village",
+        "Contact": "Abby Warren",
+        "Number": "403-463-1376"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Shoppers City East",
+        "GLA": 209000,
+        "Tenants": "The Beer Store, A&W, Tim Hortons, Bar Burrito, Shoppers Drug Mart, Costco",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Shoppers World Brampton",
+        "GLA": 694016,
+        "Tenants": "Little Caesar's, Rogers, Anderson College, The Beer Store, Specsavers, Tim Hortons, Rexall , IQBAL Foods, Fit 4 Less, Value Village, Fabricland, JYSK, Staples, Giant Tiger, GoodLife Fitness, Canadian Tire, Urban Planet, Dollarama, Real Fruit Bubble Tea, Bank of Montreal, Bell, Aldo, Subway, Carter's Osh Kosh, Bulk Barn, Foot Locker, Winners, A&W",
+        "Contact": "Jack Perzow",
+        "Number": "437-440-0444"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Shoppers World Danforth",
+        "GLA": 326303,
+        "Tenants": "Real Fruit Bubble Tea, Metro, Staples, Shoppers Drug Mart, M&M Food Market, Specsavers, Reitmans, Rogers, Dollarama, Bulk Barn, CIBC, Pet Valu, Subway, Chipotle Mexican Grill, L.A. Fitness",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Shoppes On Avenue",
+        "GLA": 20884,
+        "Tenants": "Rogers, Bank of Montreal",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Silver City Gloucester",
+        "GLA": 145468,
+        "Tenants": "Fit 4 Less, Montana's, Chapters, East Side Mario's",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "South Cambridge Shopping Centre",
+        "GLA": 189739,
+        "Tenants": "A&W, LCBO, Home Hardware, TD , Rogers, Dollarama, Pet Valu, First Choice Haircutters, The Beer Store, Bell, Zehrs, GoodLife Fitness",
+        "Contact": "Matthew McDowell",
+        "Number": "647- 502-7413"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "South Edmonton Common",
+        "GLA": 981488,
+        "Tenants": "A&W, Boston Pizza, Telus, Bell, Golf Town, Tommy Hilfiger, GNC, Rogers, The Brick, Michaels, Swiss Chalet, Old Navy, Soft Moc, Bulk Barn, Party City, Dollar Tree, Dollarama, Reitmans, Second Cup , Garage Clothing Co., London Drugs, Mastermind Toys, The Shoe Company, Chipotle Mexican Grill",
+        "Contact": "Chris Conrod",
+        "Number": "403-444-2854"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "South Hamilton Square",
+        "GLA": 298527,
+        "Tenants": "Flying Squirrel, Fabricland, JYSK, GoodLife Fitness, Dollarama, Fortino's, LCBO, Pet Valu, Subway, Scotiabank, Wendy's, Kelsey's, CIBC",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "South Trail Crossing",
+        "GLA": 311684,
+        "Tenants": "Boston Pizza, Bank of Montreal, Mr. Lube, A&W, PetSmart, Mastermind Toys, La Vie En Rose, The Shoe Company, Winners, SportChek, Dollarama, Staples, HomeSense, Marshalls, Sephora, Sherwin-Williams, Wendy's, M&M Food Market, Subway",
+        "Contact": "Laura Natale",
+        "Number": "403-444-2861"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Southbank Centre",
+        "GLA": 421227,
+        "Tenants": "Sherwin-Williams, Bulk Barn, Winners, Michaels, Dollarama, Pet Valu, GoodLife Fitness, Carter's Osh Kosh, The Shoe Company, SportChek, Sleep Country Canada",
+        "Contact": "Abby Warren",
+        "Number": "403-463-1376"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Spring Farm Marketplace",
+        "GLA": 72896,
+        "Tenants": "Sobeys, Shoppers Drug Mart",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Stock Yards Village",
+        "GLA": 504179,
+        "Tenants": "Tim Hortons, Shoeless Joe's, Snuggle Bugz, La Vie En Rose, The Children's Place, The Shoe Company, Marshalls, PetSmart, SportChek, Sleep Country Canada, Healthy Planet, Old Navy, Dollarama, Bulk Barn, RBC Royal Bank, Chipotle Mexican Grill, Rogers, Bell, Roots, Winners, HomeSense, Structube , Michaels, Anytime Fitness, Carter's Osh Kosh, Royal LePage, Nations Fresh Foods",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Summerwood Centre",
+        "GLA": 83980,
+        "Tenants": "Bank of Montreal, Shoppers Drug Mart, TD , Save-On-Foods",
+        "Contact": "Chris Conrod",
+        "Number": "403-444-2854"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Tanger Outlets Cookstown",
+        "GLA": 310594,
+        "Tenants": "Soft Moc, Under Armour, Adidas, Harvey's, Bath & Body Works, La Vie En Rose, Levi's Outlet, Aldo, H&M, American Eagle Outfitters, Carter's Osh Kosh, Body Shop, Bikini Village, Guess, Tommy Hilfiger, Skechers, Gap, Old Navy, Bar Burrito, Tim Hortons, Subway, The Shoe Company, Pandora, Swarovski, Laura Secord",
+        "Contact": "Bryan Kolle",
+        "Number": "416-866-8401"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Tanger Outlets Ottawa",
+        "GLA": 340963,
+        "Tenants": "Starbucks, Adidas, Carter's Osh Kosh, Under Armour, Sephora, The Shoe Company, Soft Moc, Bath & Body Works, Fossil, Aldo, Old Navy, Tommy Hilfiger, Gap, American Eagle Outfitters, Zumiez, Roots, Real Fruit Bubble Tea, Nike Factory Store, Levi's Outlet, Skechers, Guess, La Vie En Rose, Marshalls, Subway, Body Shop, Pandora, Swarovski",
+        "Contact": "Tom Davis",
+        "Number": "1-336-834-6859"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "The Market at Citadel",
+        "GLA": 50678,
+        "Tenants": "Shoppers Drug Mart, Scotiabank, East Side Mario's",
+        "Contact": "Chris Conrod",
+        "Number": "403-444-2854"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "The Well",
+        "GLA": 1520000,
+        "Tenants": "Shoppers Drug Mart, Adidas, Structube , Sephora, RBC Royal Bank",
+        "Contact": "Kariv Oretsky",
+        "Number": "647-236-3409"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Timberlea Landing",
+        "GLA": 104307,
+        "Tenants": "Scotiabank, Bank of Montreal, TD ",
+        "Contact": "Chris Conrod",
+        "Number": "403-444-2854"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Trafalgar Ridge Shopping Centre",
+        "GLA": 131250,
+        "Tenants": "Subway, Desjardins, Scotiabank, GoodLife Fitness",
+        "Contact": "Jack Perzow",
+        "Number": "437-440-0444"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Trinity Common Brampton",
+        "GLA": 828901,
+        "Tenants": "Metro, SportChek, Mark's, Roots, Bouclair, HomeSense, Guess, Sephora, Carter's Osh Kosh, Reitmans, Fit 4 Less, La Vie En Rose, Cineplex, Aldo, Tommy Hilfiger, LCBO, Montana's, East Side Mario's, EB Games, Subway, First Choice Haircutters, Harvey's, Bell, Telus, Rogers, Starbucks, TD , Dollarama, Party City, Tip Top, Ashley Furniture, Staples, The Shoe Company, Marshalls, DSW, Winners, Michaels",
+        "Contact": "Matthew McDowell",
+        "Number": "647- 502-7413"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Trinity Crossing",
+        "GLA": 371465,
+        "Tenants": "Play It Again Sports, Sephora, Swiss Chalet, Telus, Bulk Barn, Baskin Robbins, Bar Burrito, LCBO, Michaels, Value Village, Starbucks, The Shoe Company",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "University Plaza",
+        "GLA": 185779,
+        "Tenants": "Subway, LCBO, Canadian Tire, Shoppers Drug Mart, Home Hardware, Freshii, Dollarama, Global Pet Foods, Bulk Barn, Scotiabank, M&M Food Market",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Upper James Square",
+        "GLA": 114251,
+        "Tenants": "Winners, Mark's, Dollarama, Montana's, Starbucks",
+        "Contact": "Mackenzie Bigioni",
+        "Number": "647-237-4386"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Vaudreuil Shopping Centre",
+        "GLA": 228273,
+        "Tenants": "Harvey's, Staples, Sherwin-Williams",
+        "Contact": "Gina Mastromonaco",
+        "Number": "514-232-7570"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Verge",
+        "GLA": 122976,
+        "Tenants": "Shoppers Drug Mart, TD ",
+        "Contact": "Ethan Yaphe",
+        "Number": "416-697-9623"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Victoria Crossing",
+        "GLA": 76515,
+        "Tenants": "McDonald's, Kumon Math And Reading Centre, Little Caesar's, Tim Hortons, FreshCo., Rogers, Play It Again Sports",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Viewmount Centre",
+        "GLA": 127270,
+        "Tenants": "Best Buy, Montana's, Second Cup , HomeSense, Metro, EB Games",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Walker Place",
+        "GLA": 69857,
+        "Tenants": "Pet Valu, Shoppers Drug Mart, FreshCo., Subway, Scotiabank",
+        "Contact": "Bryan Kolle",
+        "Number": "416-866-8401"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "West Hunt Club",
+        "GLA": 143815,
+        "Tenants": "RONA, Starbucks",
+        "Contact": "Cody Perza",
+        "Number": "647-388-9036"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "White Shield Plaza",
+        "GLA": 148770,
+        "Tenants": "Lone Tai Supermarket, CIBC, Harvey's, Dollarama, Kumon Math And Reading Centre",
+        "Contact": "Ryan Ramlal",
+        "Number": "647-253-4960"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Yonge Eglinton Centre",
+        "GLA": 1059136,
+        "Tenants": "Indigo , Cineplex, Winners, GoodLife Fitness, Subway, A&W, TD , Real Fruit Bubble Tea, Tim Hortons, RBC Royal Bank, Metro, LCBO, Sephora, Reitmans, Rexall , Aroma, Carter's Osh Kosh, La Vie En Rose, Laura Secord, Telus",
+        "Contact": "Ethan Yaphe",
+        "Number": "416-697-9623"
+    },
+    {
+        "Owner": "RioCan",
+        "Address": "Yonge Sheppard Centre",
+        "GLA": 305000,
+        "Tenants": "Bank of Montreal, CIBC, The Shoe Company, Real Fruit Bubble Tea, Purdy's Chocolates, Blaze Pizza, Tim Hortons, Reitmans, Winners, A&W, Dollarama, Denny's , Shoppers Drug Mart, TD , Freshii, Second Cup , Subway, Carter's Osh Kosh, Longo's, Cactus Club Cafe, L.A. Fitness",
+        "Contact": "Lidgeia Blackburn",
+        "Number": "416-816-5034"
+    }
+]
